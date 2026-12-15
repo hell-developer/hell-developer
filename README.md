@@ -67,9 +67,7 @@ A Persian Android VPN client (Kotlin, GPL-3.0), currently in testing. Its live *
 <img src="https://github-readme-stats.vercel.app/api?username=hell-developer&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
 <img src="https://streak-stats.demolab.com?user=hell-developer&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=hell-developer&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" width="100%" />
-
-<img src="https://github-profile-trophy.vercel.app/?username=hell-developer&theme=onedark&no-frame=true&no-bg=true&margin-w=6" alt="GitHub trophies" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hell-developer&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
 </div>
 
