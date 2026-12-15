@@ -33,7 +33,7 @@ I'm **Hell Developer**, a Computer Engineering student who builds Android apps a
 
 </div>
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
 
 ### 📱 Postkandi VPN
 
@@ -44,8 +44,21 @@ A Persian Android VPN client (Kotlin, GPL-3.0), currently in testing. Its live *
 <a href="https://github.com/hell-developer/postkandi-content">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=hell-developer&repo=postkandi-content&theme=tokyonight&hide_border=true" alt="postkandi-content" />
 </a>
+<a href="https://github.com/hell-developer/admin-panel-dashboard">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=hell-developer&repo=admin-panel-dashboard&theme=tokyonight&hide_border=true" alt="admin-panel-dashboard" />
+</a>
+<a href="https://github.com/hell-developer/v2ray-sub-tester">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=hell-developer&repo=v2ray-sub-tester&theme=tokyonight&hide_border=true" alt="v2ray-sub-tester" />
+</a>
+<a href="https://github.com/hell-developer/fatools">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=hell-developer&repo=fatools&theme=tokyonight&hide_border=true" alt="fatools" />
+</a>
 
 </div>
+
+- 🖥️ **[Admin Panel Dashboard](https://github.com/hell-developer/admin-panel-dashboard)** — bilingual (EN/FA) admin dashboard with charts, dark/light themes and RTL support · [Live demo](https://hell-developer.github.io/admin-panel-dashboard/)
+- ⚡ **[V2Ray Sub Tester](https://github.com/hell-developer/v2ray-sub-tester)** — parse V2Ray/Xray subscriptions and latency-test servers from the command line (Python, zero dependencies)
+- 🛠️ **[FaTools](https://github.com/hell-developer/fatools)** — Persian utilities for Python: Jalali dates, number-to-words, Iranian validators
 
 ## 📊 GitHub Stats
 
