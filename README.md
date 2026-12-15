@@ -53,12 +53,16 @@ A Persian Android VPN client (Kotlin, GPL-3.0), currently in testing. Its live *
 <a href="https://github.com/hell-developer/fatools">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=hell-developer&repo=fatools&theme=tokyonight&hide_border=true" alt="fatools" />
 </a>
+<a href="https://github.com/hell-developer/qr-code-generator">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=hell-developer&repo=qr-code-generator&theme=tokyonight&hide_border=true" alt="qr-code-generator" />
+</a>
 
 </div>
 
 - 🖥️ **[Admin Panel Dashboard](https://github.com/hell-developer/admin-panel-dashboard)** — bilingual (EN/FA) admin dashboard with charts, dark/light themes and RTL support · [Live demo](https://hell-developer.github.io/admin-panel-dashboard/)
 - ⚡ **[V2Ray Sub Tester](https://github.com/hell-developer/v2ray-sub-tester)** — parse V2Ray/Xray subscriptions and latency-test servers from the command line (Python, zero dependencies)
 - 🛠️ **[FaTools](https://github.com/hell-developer/fatools)** — Persian utilities for Python: Jalali dates, number-to-words, Iranian validators
+- 🔳 **[QR Code Generator](https://github.com/hell-developer/qr-code-generator)** — bilingual (EN/FA) QR generator for URLs, Wi-Fi, email, phone, SMS and vCards · [Live demo](https://hell-developer.github.io/qr-code-generator/)
 
 ## 📊 GitHub Stats
 
