@@ -37,13 +37,10 @@ I'm **Hell Developer**, a Computer Engineering student who builds Android apps a
 
 ### 📱 Postkandi VPN
 
-A Persian Android VPN client (Kotlin, GPL-3.0), currently in testing. Its live **Postkandi page** shows real photos of my home village and live weather, updated from GitHub without publishing a new app release.
+A Persian Android VPN client (Kotlin, GPL-3.0), currently in testing. Its live **Postkandi page** shows real photos of my home village and live weather, updated online without publishing a new app release.
 
 <div align="center">
 
-<a href="https://github.com/hell-developer/postkandi-content">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=hell-developer&repo=postkandi-content&theme=tokyonight&hide_border=true" alt="postkandi-content" />
-</a>
 <a href="https://github.com/hell-developer/admin-panel-dashboard">
   <img src="https://github-readme-stats.vercel.app/api/pin/?username=hell-developer&repo=admin-panel-dashboard&theme=tokyonight&hide_border=true" alt="admin-panel-dashboard" />
 </a>
